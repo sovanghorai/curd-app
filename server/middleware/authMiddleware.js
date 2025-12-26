@@ -1,5 +1,5 @@
 import jwt from 'jsonwebtoken';
-import User from '../models/User.js';
+import User from '../models/dealer.model.js';
 
 const JWT_SECRET = process.env.JWT_SECRET || 'change_this_secret';
 

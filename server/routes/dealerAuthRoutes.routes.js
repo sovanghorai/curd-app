@@ -6,7 +6,7 @@ import {
   loginWithEmail,
   sendLoginOTP,
   verifyLoginOTP
-} from '../controllers/authController.js';
+} from '../controllers/dealerAuthController.js';
 
 const router = express.Router();
 
